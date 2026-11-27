@@ -1,27 +1,72 @@
-# Neelesh Choudhary — Portfolio
+# Neelesh Choudhary – Portfolio
 
-A responsive personal portfolio built with React, Vite and CSS.
+🌐 **Live Website:** https://portfolio-frontend-ten-pied.vercel.app
 
-## Run locally
+A personal portfolio website showcasing my projects, technical skills, and experience in Software Development, AI/ML, Data Science, and Computer Vision.
 
-1. Install Node.js (LTS): https://nodejs.org/
-2. Extract this folder and open it in VS Code.
-3. Open the terminal in the project folder and run:
+## About
+
+I'm an Engineering Physics undergraduate at IIT Mandi, graduating in 2027, interested in building practical software and AI-driven solutions.
+
+This portfolio highlights my technical projects and work.
+
+## Features
+
+- Responsive design for desktop and mobile
+- Interactive project showcase
+- Project category filtering
+- Dark and light theme
+- Navigation across portfolio sections
+- Direct links to GitHub projects
+
+## Tech Stack
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Lucide React
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/neeleshxq/Portfolio-frontend.git
+```
+
+Navigate to the project:
+
+```bash
+cd Portfolio-frontend
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-4. Open the local URL printed in the terminal (usually http://localhost:5173).
+Open the local URL displayed in your terminal.
 
-## Before publishing
+## Deployment
 
-- Confirm the experience dates and all resume details are current.
-- Replace the GitHub profile links on project cards 02–04 with their exact repository URLs.
-- Confirm the LinkedIn URL.
-- To create a production build, run `npm run build`.
+Deployed using **Vercel** with automatic deployments connected to GitHub.
 
-## Deploy
+🌐 **Live Portfolio:** https://portfolio-frontend-ten-pied.vercel.app
 
-Push the folder to GitHub, then import the repository into Vercel. Vercel detects Vite automatically; use `npm run build` as the build command and `dist` as the output directory.
+## Connect
+
+- **GitHub:** https://github.com/neeleshxq
+- **Portfolio:** https://portfolio-frontend-ten-pied.vercel.app
+
+---
+
+© 2026 Neelesh Choudhary. All rights reserved.
