@@ -1,0 +1,58 @@
+import { Code2, BrainCircuit, Database } from "lucide-react";
+import { PROJECT_CATEGORIES } from "./types";
+import type { Filter, NavItem, Project, Skill } from "./types";
+
+export const projects: Project[] = [
+  {
+    no: "01", category: "AI / DATA", title: "AI Product Analytics Platform",
+    description: "An LLM-powered analytics platform that turns natural-language business questions into validated SQL queries and actionable insights.",
+    tags: ["Gemini", "Text-to-SQL", "SQL", "Streamlit"],
+    outcome: "Schema-aware query generation · KPI analysis · Interactive dashboards",
+    link: "https://github.com/neeleshxq/ai-product-analytics"
+  },
+  {
+    no: "02", category: "GENERATIVE AI", title: "Stable Diffusion Video Generation",
+    description: "A modular text-to-video pipeline using diffusion transformers and VAE-based latent representations, with spatial-temporal attention.",
+    tags: ["PyTorch", "Diffusion Models", "VAE", "Transformers"],
+    outcome: "25% improvement in temporal consistency (as reported in project evaluation)",
+    link: "https://github.com/neeleshxq"
+  },
+  {
+    no: "03", category: "COMPUTER VISION", title: "FlakeScope – MoS₂ Image Segmentation",
+    description: "An image analysis tool for automatically segmenting MoS₂ flakes and substrate regions from optical microscopy images using intensity-based segmentation.",
+    tags: ["Python", "OpenCV", "Image Processing", "Computer Vision"],
+    outcome: "Automated region segmentation · Connected-component labeling · Mean intensity and Weber contrast analysis",
+    link: "https://github.com/neeleshxq/FlakeScope"
+  },
+  {
+    no: "04", category: "RECOMMENDER SYSTEMS", title: "Hybrid Movie Recommendation System",
+    description: "A personalized Top-K recommender combining collaborative filtering, TF-IDF content features and a LightGBM ranking model.",
+    tags: ["Python", "TF-IDF", "LightGBM", "Learning-to-Rank"],
+    outcome: "Evaluated with temporal Precision@K, Recall@K and NDCG@K",
+    link: "https://github.com/neeleshxq"
+  },
+  {
+    no: "05", category: "MACHINE LEARNING", title: "Retail Sales Analytics & Forecasting",
+    description: "An end-to-end Walmart store-level sales forecasting pipeline using lag features, rolling windows and an LSTM model.",
+    tags: ["TensorFlow", "LSTM", "Time Series", "Pandas"],
+    outcome: "WAPE 12.70% · R² 0.9733 · RMSE 3572.45",
+    link: "https://github.com/neeleshxq"
+  }
+];
+
+export const skills: Skill[] = [
+  { icon: Code2, title: "Programming", items: "Python · C++ · SQL · JavaScript · TypeScript · React" },
+  { icon: BrainCircuit, title: "AI & Machine Learning", items: "PyTorch · TensorFlow · Scikit-learn · LLMs · Transformers · RAG · LightGBM" },
+  { icon: Database, title: "Data & Backend", items: "PostgreSQL · Pandas · NumPy · FastAPI · Streamlit · Webhooks · n8n" }
+];
+
+export const navItems: NavItem[] = [
+  { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
+  { label: "Skills", href: "#skills" },
+  { label: "Contact", href: "#contact" }
+];
+
+/** Filter buttons: "ALL" first, then each category in the same order as before. */
+export const filterOptions: Filter[] = ["ALL", ...PROJECT_CATEGORIES];
