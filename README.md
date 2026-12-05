@@ -1,72 +1,101 @@
-# Neelesh Choudhary – Portfolio
+# Neelesh Choudhary — Portfolio
 
-🌐 **Live Website:** https://portfolio-frontend-ten-pied.vercel.app
+Personal portfolio built with **React, TypeScript, and Vite**, showcasing my technical projects, skills, and experience.
 
-A personal portfolio website showcasing my projects, technical skills, and experience in Software Development, AI/ML, Data Science, and Computer Vision.
-
-## About
-
-I'm an Engineering Physics undergraduate at IIT Mandi, graduating in 2027, interested in building practical software and AI-driven solutions.
-
-This portfolio highlights my technical projects and work.
-
-## Features
-
-- Responsive design for desktop and mobile
-- Interactive project showcase
-- Project category filtering
-- Dark and light theme
-- Navigation across portfolio sections
-- Direct links to GitHub projects
+🌐 **Live Website:** https://portfolio-frontend-ten-pied.vercel.app/
 
 ## Tech Stack
 
 - React
-- JavaScript
+- TypeScript
+- Vite
 - HTML5
 - CSS3
-- Vite
-- Lucide React
+- JavaScript
+- Git & GitHub
+- Vercel
 
-## Run Locally
+## Features
 
-Clone the repository:
+- Responsive portfolio design
+- TypeScript-powered React components
+- Reusable and strongly typed components
+- Project showcase
+- Project category filtering
+- Project search functionality
+- Typed project data and interfaces
+- Modern UI and styling
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── FilterBar.tsx
+│   ├── ProjectCard.tsx
+│   └── SearchBar.tsx
+├── utils/
+│   └── filterProjects.ts
+├── data.ts
+├── types.ts
+├── main.tsx
+└── vite-env.d.ts
+
+index.html
+package.json
+tsconfig.json
+vite.config.ts
+```
+
+## Getting Started
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/neeleshxq/Portfolio-frontend.git
 ```
 
-Navigate to the project:
+### 2. Navigate to the project
 
 ```bash
 cd Portfolio-frontend
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+## TypeScript Validation
+
+Run the TypeScript compiler check:
+
+```bash
+npx tsc --noEmit
+```
+
+## Production Build
+
+```bash
+npm run build
+```
 
 ## Deployment
 
-Deployed using **Vercel** with automatic deployments connected to GitHub.
+The portfolio is hosted on Vercel and connected to GitHub for automatic deployments from the `main` branch.
 
-🌐 **Live Portfolio:** https://portfolio-frontend-ten-pied.vercel.app
+## Author
 
-## Connect
+**Neelesh Choudhary**
 
-- **GitHub:** https://github.com/neeleshxq
-- **Portfolio:** https://portfolio-frontend-ten-pied.vercel.app
+IIT Mandi
 
----
-
-© 2026 Neelesh Choudhary. All rights reserved.
+- GitHub: https://github.com/neeleshxq
+- Portfolio: https://portfolio-frontend-ten-pied.vercel.app/
