@@ -153,7 +153,7 @@ function App() {
         </section>
       </main>
       )}
-      <footer><span>© 2026 Neelesh Choudhary</span><span>DESIGNED & BUILT WITH REACT</span><a href="#home">BACK TO TOP ↑</a></footer>
+      <footer><span>© 2026 Neelesh Choudhary</span><span>DESIGNED & BUILT WITH REACT</span><a href="#home" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>BACK TO TOP ↑</a></footer>
     </div>
   );
 }
