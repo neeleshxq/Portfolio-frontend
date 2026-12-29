@@ -87,6 +87,7 @@ function App() {
           <div className="actions">
             <a className="primary-btn" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
             <a className="text-btn" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={16}/></a>
+            <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
           </div>
           <div className="hero-meta"><span>INDIA</span><i/> <span>IIT MANDI · B.TECH 2027</span><i/> <span>SOFTWARE / AI / ML</span></div>
           <div className="scroll-note">SCROLL TO EXPLORE ↓</div>
