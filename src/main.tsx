@@ -91,7 +91,7 @@ function App() {
             <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
             <a className="text-btn" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={16}/></a>
           </div>
-          <div className="hero-meta"><span>INDIA</span><i/> <span>IIT MANDI · B.TECH 2027</span><i/> <span>SOFTWARE / AI / ML / PRODUCT</span></div>
+          <div className="hero-meta"><span>INDIA</span><i/> <span>IIT MANDI · B.TECH 2027</span><i/> <span>SDE / AI/ML / FDE</span></div>
           <div className="scroll-note">SCROLL TO EXPLORE ↓</div>
         </section>
 
@@ -105,6 +105,7 @@ function App() {
               <div className="socials">
                 <a href="https://github.com/neeleshxq" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ArrowUpRight size={14}/></a>
                 <a href="https://linkedin.com/in/neeleshchoudhary" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={14}/></a>
+                <a href="https://instagram.com/aryanraval__" target="_blank" rel="noreferrer"><Instagram size={17}/> Instagram <ArrowUpRight size={14}/></a>
               </div>
             </div>
           </div>
