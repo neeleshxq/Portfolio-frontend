@@ -746,3 +746,5 @@
 }
 .product-root .hero{padding-top:90px}
 @media(max-width:860px){.product-root .hero{padding-top:70px}}
+.product-root .sec{padding:112px 0}
+@media(max-width:860px){.product-root .sec{padding:78px 0}}
