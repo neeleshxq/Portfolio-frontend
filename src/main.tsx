@@ -26,7 +26,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
 
   const navigate = useCallback((next: string): void => {
-    if (next !== window.location.pathname) window.history.pushState(null, "", next);
+    if (next !== window.location.pathname || window.location.hash) window.history.pushState(null, "", next);
     setPath(next);
   }, []);
 
@@ -42,8 +42,10 @@ function App() {
     document.title = productRoute ? productTitles[productRoute] : "Neelesh Choudhary | Portfolio";
     if (productRoute) {
       window.scrollTo({ top: 0, left: 0 });
-    } else if (window.location.hash) {
+    } else if (window.location.hash && window.location.hash !== "#home") {
       document.querySelector(window.location.hash)?.scrollIntoView();
+    } else {
+      window.scrollTo({ top: 0, left: 0 });
     }
   }, [productRoute]);
 
