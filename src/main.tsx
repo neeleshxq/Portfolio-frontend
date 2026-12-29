@@ -83,7 +83,7 @@ function App() {
       ) : (
       <main>
         <section className="hero section" id="home">
-          <div className="eyebrow">OPEN TO SOFTWARE & AI/ML OPPORTUNITIES</div>
+          <div className="eyebrow"><span className="dot"/> OPEN TO SOFTWARE & AI/ML OPPORTUNITIES</div>
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build software<br/>with data & AI.</h1>
           <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, interested in building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
           <div className="actions">
