@@ -744,3 +744,5 @@
 .product-root .overview{align-items:stretch}
 .product-root .overview .ocard{height:100%}
 }
+.product-root .hero{padding-top:140px}
+@media(max-width:860px){.product-root .hero{padding-top:105px}}
