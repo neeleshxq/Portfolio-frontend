@@ -105,7 +105,6 @@ function App() {
               <div className="socials">
                 <a href="https://github.com/neeleshxq" target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ArrowUpRight size={14}/></a>
                 <a href="https://linkedin.com/in/neeleshchoudhary" target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ArrowUpRight size={14}/></a>
-                <a href="https://instagram.com/aryanraval__" target="_blank" rel="noreferrer"><Instagram size={17}/> Instagram <ArrowUpRight size={14}/></a>
               </div>
             </div>
           </div>
