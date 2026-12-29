@@ -1,6 +1,6 @@
 # Neelesh Choudhary — Portfolio
 
-Personal portfolio built with **React, TypeScript, and Vite**, showcasing my technical projects, skills, and experience.
+Personal portfolio built with **React, TypeScript, and Vite**, showcasing my technical projects, skills, experience, and product case studies.
 
 🌐 **Live Website:** https://portfolio-frontend-ten-pied.vercel.app/
 
@@ -23,6 +23,8 @@ Personal portfolio built with **React, TypeScript, and Vite**, showcasing my tec
 - Project showcase
 - Project category filtering
 - Project search functionality
+- Product page with two case studies: Blinkit ReturnSync and OYO Arrival Assist
+- Dark / light theme toggle
 - Typed project data and interfaces
 - Modern UI and styling
 
@@ -34,6 +36,10 @@ src/
 │   ├── FilterBar.tsx
 │   ├── ProjectCard.tsx
 │   └── SearchBar.tsx
+├── product/
+│   ├── ProductPage.tsx
+│   ├── product.css
+│   └── productMarkup.ts
 ├── utils/
 │   └── filterProjects.ts
 ├── data.ts
@@ -41,6 +47,7 @@ src/
 ├── main.tsx
 └── vite-env.d.ts
 
+vercel.json
 index.html
 package.json
 tsconfig.json
@@ -86,6 +93,15 @@ npx tsc --noEmit
 ```bash
 npm run build
 ```
+
+## Routes
+
+- `/` — Home (about, experience, projects, skills, contact)
+- `/product` — Product case studies
+- `/product/blinkit-returnsync` — Blinkit ReturnSync
+- `/product/oyo-arrival-assist` — OYO Arrival Assist
+
+`vercel.json` rewrites all routes to `index.html` so direct links work on Vercel.
 
 ## Deployment
 
