@@ -91,8 +91,8 @@ function App() {
             <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
             <a className="text-btn" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={16}/></a>
           </div>
-          <div className="hero-meta"><span>INDIA</span><i className="dot"/> <span>IIT MANDI · B.TECH 2027</span></div>
-          <div className="hero-meta" style={{marginTop:"6px"}}><i className="dot"/><span>SDE / AI/ML / FDE</span></div>
+          <div className="hero-meta"><span>INDIA</span><i className="dot" style={{background:"var(--accent)",boxShadow:"0 0 12px var(--accent)"}}/> <span>IIT MANDI · B.TECH 2027</span></div>
+          <div className="hero-meta" style={{marginTop:"6px"}}><span>SDE / AI/ML / FDE</span></div>
           <div className="scroll-note">SCROLL TO EXPLORE ↓</div>
         </section>
 
