@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide-react";
 import { FilterBar } from "./components/FilterBar";
@@ -7,13 +7,57 @@ import { SearchBar } from "./components/SearchBar";
 import { filterOptions, navItems, projects, skills } from "./data";
 import { filterProjects } from "./utils/filterProjects";
 import type { Filter, Theme } from "./types";
+import { ProductPage } from "./product/ProductPage";
+import type { ProductRoute } from "./product/ProductPage";
 import "./styles.css";
 
+const productRoutes: ProductRoute[] = ["/product", "/product/blinkit-returnsync", "/product/oyo-arrival-assist"];
+const productTitles: Record<ProductRoute, string> = {
+  "/product": "Product — Neelesh Choudhary",
+  "/product/blinkit-returnsync": "ReturnSync — Blinkit PM Case Study",
+  "/product/oyo-arrival-assist": "Arrival Assist — OYO Product Teardown",
+};
+
 function App() {
+  const [path, setPath] = useState<string>(() => window.location.pathname);
   const [theme, setTheme] = useState<Theme>("dark");
   const [filter, setFilter] = useState<Filter>("ALL");
   const [query, setQuery] = useState<string>("");
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
+
+  const navigate = useCallback((next: string): void => {
+    if (next !== window.location.pathname) window.history.pushState(null, "", next);
+    setPath(next);
+  }, []);
+
+  useEffect(() => {
+    const onPopState = (): void => setPath(window.location.pathname);
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  const productRoute = productRoutes.includes(path as ProductRoute) ? (path as ProductRoute) : null;
+
+  useEffect(() => {
+    document.title = productRoute ? productTitles[productRoute] : "Neelesh Choudhary | Portfolio";
+    if (productRoute) {
+      window.scrollTo({ top: 0, left: 0 });
+    } else if (window.location.hash) {
+      document.querySelector(window.location.hash)?.scrollIntoView();
+    }
+  }, [productRoute]);
+
+  const handleNavClick = (href: string) => (event: React.MouseEvent): void => {
+    closeMenu();
+    if (href.startsWith("/")) {
+      event.preventDefault();
+      navigate(href);
+    } else if (path !== "/") {
+      event.preventDefault();
+      window.history.pushState(null, "", `/${href}`);
+      setPath("/");
+    }
+  };
 
   const visible = filterProjects(projects, filter, query);
   const toggleTheme = (): void => setTheme(t => (t === "dark" ? "light" : "dark"));
@@ -22,16 +66,19 @@ function App() {
   return (
     <div className={`site ${theme}`}>
       <header className="nav">
-        <a className="brand" href="#home">NC<span>.</span></a>
+        <a className="brand" href="#home" onClick={handleNavClick("#home")}>NC<span>.</span></a>
         <button className="mobile-menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle menu">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "navlinks open" : "navlinks"}>
           {navItems.map(({ label, href }) => (
-            <a key={href} href={href} onClick={closeMenu}>{label}</a>
+            <a key={href} href={href} onClick={handleNavClick(href)}>{label}</a>
           ))}
         </nav>
         <button className="theme" onClick={toggleTheme} aria-label="Toggle theme">{theme === "dark" ? <Sun size={18}/> : <Moon size={18}/>}</button>
       </header>
 
+      {productRoute ? (
+        <ProductPage route={productRoute} navigate={navigate} />
+      ) : (
       <main>
         <section className="hero section" id="home">
           <div className="eyebrow"><span className="dot"/> OPEN TO SOFTWARE & AI/ML OPPORTUNITIES</div>
@@ -102,6 +149,7 @@ function App() {
           <div className="contact-links"><a href="mailto:neeleshc995@gmail.com">neeleshc995@gmail.com</a><a href="https://github.com/neeleshxq" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/neeleshchoudhary" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
         </section>
       </main>
+      )}
       <footer><span>© 2026 Neelesh Choudhary</span><span>DESIGNED & BUILT WITH REACT</span><a href="#home">BACK TO TOP ↑</a></footer>
     </div>
   );

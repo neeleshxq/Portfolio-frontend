@@ -50,6 +50,7 @@ export const navItems: NavItem[] = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Product", href: "/product" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" }
 ];
