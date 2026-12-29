@@ -740,3 +740,7 @@
 .product-root .overview .case-head:nth-child(3){order:2}
 .product-root .overview .ocard.oy{order:4}
 }
+@media(min-width:861px){
+.product-root .overview{align-items:stretch}
+.product-root .overview .ocard{height:100%}
+}
