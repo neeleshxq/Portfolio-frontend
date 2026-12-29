@@ -86,7 +86,7 @@ function App() {
           <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, interested in building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
           <div className="actions">
             <a className="primary-btn" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
-            <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>See product work <ArrowUpRight size={16}/></a>
+            <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
             <a className="text-btn" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={16}/></a>
           </div>
           <div className="hero-meta"><span>INDIA</span><i/> <span>IIT MANDI · B.TECH 2027</span><i/> <span>SOFTWARE / AI / ML / PRODUCT</span></div>
