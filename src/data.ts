@@ -4,11 +4,12 @@ import type { Filter, NavItem, Project, Skill } from "./types";
 
 export const projects: Project[] = [
   {
-    no: "01", category: "AI / DATA", title: "AI Product Analytics Platform",
-    description: "An LLM-powered analytics platform that turns natural-language business questions into validated SQL queries and actionable insights.",
-    tags: ["Gemini", "Text-to-SQL", "SQL", "Streamlit"],
-    outcome: "Schema-aware query generation · KPI analysis · Interactive dashboards",
-    link: "https://github.com/neeleshxq/ai-product-analytics"
+    no: "01", category: "AI / DATA", title: "Agentic ERP Analyst",
+    description: "Ask ERP data questions in plain English — a Gemini agent writes safe SQL on DuckDB, flags invoice/PO anomalies, and proposes fixes a human approves.",
+    tags: ["Gemini", "Text-to-SQL", "DuckDB", "Streamlit"],
+    outcome: "20/20 benchmark · Human-in-the-loop approvals · Full audit trail",
+    link: "https://github.com/neeleshxq/agentic-erp-analyst",
+    live: "https://askerp.streamlit.app/"
   },
   {
     no: "02", category: "GENERATIVE AI", title: "Stable Diffusion Video Generation",

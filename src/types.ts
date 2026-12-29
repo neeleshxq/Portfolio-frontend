@@ -23,6 +23,7 @@ export interface Project {
   tags: string[];
   outcome: string;
   link: string;
+  live?: string;
 }
 
 export interface Skill {
