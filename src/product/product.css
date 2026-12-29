@@ -721,3 +721,7 @@
 
 .product-root .case-head{display:flex;align-items:center;gap:14px;margin:26px 0 4px}.product-root .case-head span{font-size:34px;font-weight:900;opacity:.25;line-height:1}.product-root .case-head b{display:block;font-size:19px}.product-root .case-head small{opacity:.65}
 @media(min-width:861px){.product-root .overview .case-head{grid-column:1/-1}}
+
+/* Match original home: same background, centred container */
+.product-root{max-width:1064px;margin:0 auto;background:transparent;padding-left:28px;padding-right:28px;--bg:#0b0d10;--panel:#11151a;--panel2:#141a20;--line:#252b32;--ink:#f1f3f5;--mut:#9aa3ad;--dim:#9aa3ad;--lime:#b6f36b}
+.site.light .product-root{--bg:#f7f8f5;--panel:#ffffff;--panel2:#ffffff;--line:#dfe4df;--ink:#171b1f;--mut:#657078;--dim:#657078;--lime:#4c7e19;background:transparent}
