@@ -718,3 +718,6 @@
    (var(--bg) in both themes), not the page backdrop behind it. */
 .product-root{background:var(--bg);color:var(--ink)}
 .site.light .product-root{background:var(--bg)}
+
+.product-root .case-head{display:flex;align-items:center;gap:14px;margin:26px 0 4px}.product-root .case-head span{font-size:34px;font-weight:900;opacity:.25;line-height:1}.product-root .case-head b{display:block;font-size:19px}.product-root .case-head small{opacity:.65}
+@media(min-width:861px){.product-root .overview .case-head{grid-column:1/-1}}
