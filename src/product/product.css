@@ -725,3 +725,18 @@
 /* Match original home: same background, centred container */
 .product-root{max-width:1064px;margin:0 auto;background:transparent;padding-left:28px;padding-right:28px;--bg:#0b0d10;--panel:#11151a;--panel2:#141a20;--line:#252b32;--ink:#f1f3f5;--mut:#9aa3ad;--dim:#9aa3ad;--lime:#b6f36b}
 .site.light .product-root{--bg:#f7f8f5;--panel:#ffffff;--panel2:#ffffff;--line:#dfe4df;--ink:#171b1f;--mut:#657078;--dim:#657078;--lime:#4c7e19;background:transparent}
+
+/* Desktop: case cards side by side like case-study layout */
+@media(min-width:861px){
+.product-root .overview{grid-template-columns:1fr 1fr;align-items:start}
+.product-root .overview .case-head{grid-column:auto}
+.product-root .overview .case-head:nth-of-type(1){grid-column:1}
+}
+@media(min-width:861px){
+.product-root .overview{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.product-root .overview .case-head{grid-column:auto;margin-top:10px}
+.product-root .overview .case-head:nth-child(1){order:1}
+.product-root .overview .ocard.bk{order:3}
+.product-root .overview .case-head:nth-child(3){order:2}
+.product-root .overview .ocard.oy{order:4}
+}
