@@ -43,11 +43,18 @@ function App() {
     if (productRoute) {
       window.scrollTo({ top: 0, left: 0 });
     } else if (window.location.hash && window.location.hash !== "#home") {
-      document.querySelector(window.location.hash)?.scrollIntoView();
+      document.querySelector(window.location.hash)?.scrollIntoView({ behavior: "smooth" });
     } else {
       window.scrollTo({ top: 0, left: 0 });
     }
   }, [productRoute]);
+
+  useEffect(() => {
+    const els = document.querySelectorAll(".section, .hero");
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.classList.add("in"); }), { threshold: 0.12 });
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, [path]);
 
   const handleNavClick = (href: string) => (event: React.MouseEvent): void => {
     closeMenu();

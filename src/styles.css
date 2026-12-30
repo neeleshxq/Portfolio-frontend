@@ -8,3 +8,6 @@ html{scroll-behavior:smooth}
 .section,.hero{animation:fadeUp .7s ease both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.section,.hero{animation:none}}
+.section,.hero{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;animation:none}
+.section.in,.hero.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.section,.hero{opacity:1;transform:none;transition:none}}
