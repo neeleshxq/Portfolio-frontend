@@ -19,3 +19,7 @@ html{scroll-behavior:smooth}
 .section,.hero{transform:translateY(28px)}
 .section.in,.hero.in{transform:none}
 .section,.hero{transition:opacity .5s ease,transform .5s ease}
+.section{padding:56px 28px}
+@media(max-width:700px){.section{padding:39px 22px}}
+.section,.hero{transform:translateY(22px)}
+.section.in,.hero.in{transform:none}
