@@ -11,3 +11,6 @@ html{scroll-behavior:smooth}
 .section,.hero{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;animation:none}
 .section.in,.hero.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.section,.hero{opacity:1;transform:none;transition:none}}
+
+.section{padding:70px 28px}
+@media(max-width:700px){.section{padding:48px 22px}}
