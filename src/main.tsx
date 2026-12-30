@@ -85,7 +85,7 @@ function App() {
         <section className="hero section" id="home">
           <div className="eyebrow"><span className="dot"/> OPEN TO SDE & AI/ML OPPORTUNITIES</div>
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build software<br/>with data & AI.</h1>
-          <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
+          <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, interested in building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
           <div className="actions">
             <a className="primary-btn" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
             <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
