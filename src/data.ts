@@ -19,7 +19,7 @@ export const projects: Project[] = [
     link: "https://github.com/neeleshxq/MNIST-diffusion-pipeline"
   },
   {
-    no: "03", category: "COMPUTER VISION", title: "FlakeScope – Optical Microscopy Image Segmenter",
+    no: "03", category: "COMPUTER VISION", title: "FlakeScope – Optical Microscopy Images Segmenter",
     description: "An image analysis tool for automatically segmenting MoS₂ flakes and substrate regions from optical microscopy images using intensity-based segmentation.",
     tags: ["Python", "OpenCV", "Image Processing", "Computer Vision"],
     outcome: "Automated region segmentation · Connected-component labeling · Mean intensity and Weber contrast analysis",
