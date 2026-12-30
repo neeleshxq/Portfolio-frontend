@@ -4,3 +4,5 @@
 .search{width:100%;max-width:340px;display:block;margin-bottom:14px;background:transparent;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:2px;font:11px 'DM Mono',monospace;letter-spacing:.08em;outline:none}.search::placeholder{color:var(--muted)}.search:focus{border-color:var(--accent)}.no-results{color:var(--muted);font-size:13px;margin:6px 0 0}
 .actions{flex-wrap:wrap}
 @media(max-width:640px){.actions{gap:18px 22px}.actions .text-btn:last-child{flex-basis:100%}}
+@media(max-width:640px){.actions{gap:14px 16px}.actions .primary-btn{padding:13px 15px}.actions .text-btn{white-space:nowrap}}
+@media(max-width:640px){.actions .text-btn:last-child{justify-content:center;text-align:center}}
