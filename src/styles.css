@@ -50,3 +50,13 @@ html{scroll-behavior:smooth}
 @media(max-width:640px){.actions{gap:12px}.actions .text-btn{padding:12px 14px}.actions .text-btn:nth-child(3){padding-left:14px}}
 
 .actions .text-btn:hover,.actions .text-btn:active{border-color:var(--accent);color:var(--accent)}
+
+.menu-cta{display:none}
+@media(max-width:700px){
+.nav{position:relative;z-index:60}
+.nav .brand,.nav .theme,.nav .mobile-menu{position:relative;z-index:61}
+.navlinks.open{position:fixed;inset:0;top:0;left:0;right:0;bottom:0;background:var(--bg);padding:110px 28px 40px;z-index:55;flex-direction:column;gap:8px;border-bottom:0}
+.navlinks.open a{font:750 34px Manrope;letter-spacing:-.03em;color:var(--text);padding:10px 0;border-bottom:1px solid var(--line)}
+.navlinks.open a::after{display:none}
+.navlinks.open .menu-cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:16px 20px;background:var(--accent);color:#10140b;font:700 15px 'DM Sans';letter-spacing:0;border-bottom:0;border-radius:3px;align-self:flex-start}
+}
