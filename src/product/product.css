@@ -764,3 +764,4 @@
 .product-root .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .product-root .reveal.in{opacity:1;transform:none;animation:none}
 @media(prefers-reduced-motion:reduce){.product-root .reveal{opacity:1;transform:none;transition:none}}
+.product-root .story .reveal{transition:opacity .4s ease,transform .4s ease}
