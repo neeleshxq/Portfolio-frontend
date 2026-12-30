@@ -20,7 +20,7 @@ const productTitles: Record<ProductRoute, string> = {
 
 function App() {
   const [path, setPath] = useState<string>(() => window.location.pathname);
-  const [theme, setTheme] = useState<Theme>("dark");
+  const [theme, setTheme] = useState<Theme>("light");
   const [filter, setFilter] = useState<Filter>("ALL");
   const [query, setQuery] = useState<string>("");
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
