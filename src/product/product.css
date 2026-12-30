@@ -755,3 +755,5 @@
 @media(max-width:860px){.product-root .hero{padding-bottom:48px}.product-root .sec{padding:48px 0}}
 @media(max-width:860px){.product-root .split2{justify-items:center}.product-root .split2>*{width:100%;min-width:0}.product-root .phone{margin:0 auto}}
 @media(max-width:860px){.product-root .tiles{grid-template-columns:1fr 1fr!important}.product-root .tile{min-width:0;padding:18px}.product-root .tile .big{font-size:clamp(28px,9vw,44px)}}
+.product-root .hero{padding-bottom:56px}.product-root .sec{padding:56px 0}
+@media(max-width:860px){.product-root .hero{padding-bottom:39px}.product-root .sec{padding:39px 0}}
