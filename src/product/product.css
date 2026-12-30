@@ -757,3 +757,5 @@
 @media(max-width:860px){.product-root .tiles{grid-template-columns:1fr 1fr!important}.product-root .tile{min-width:0;padding:18px}.product-root .tile .big{font-size:clamp(28px,9vw,44px)}}
 .product-root .hero{padding-bottom:56px}.product-root .sec{padding:56px 0}
 @media(max-width:860px){.product-root .hero{padding-bottom:39px}.product-root .sec{padding:39px 0}}
+.product-root .hero{padding-bottom:32px}.product-root .sec{padding:32px 0}
+@media(max-width:860px){.product-root .hero{padding-bottom:24px}.product-root .sec{padding:24px 0}}
