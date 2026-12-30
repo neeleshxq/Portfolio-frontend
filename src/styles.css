@@ -24,3 +24,4 @@ html{scroll-behavior:smooth}
 .section,.hero{transform:translateY(22px)}
 .section.in,.hero.in{transform:none}
 .section,.hero{transition:opacity .7s ease,transform .7s ease}
+.section,.hero{transition:opacity .6s ease,transform .6s ease}
