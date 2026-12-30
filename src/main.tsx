@@ -163,7 +163,7 @@ function App() {
           <h2>Have an interesting<br/><span>problem to solve?</span></h2>
           <p>I'm interested in software development, AI/ML and product-focused engineering opportunities.</p>
           <a className="primary-btn" href="mailto:neeleshc995@gmail.com">Say hello <Mail size={17}/></a>
-          <div className="contact-links"><a href="mailto:neeleshc995@gmail.com">neeleshc995@gmail.com</a><a href="https://github.com/neeleshxq" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/neeleshchoudhary" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+          <div className="contact-links social-circles"><a href="https://github.com/neeleshxq" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={20}/></a><a href="https://linkedin.com/in/neeleshchoudhary" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={20}/></a></div>
         </section>
       </main>
       )}

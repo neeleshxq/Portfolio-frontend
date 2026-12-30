@@ -25,3 +25,5 @@ html{scroll-behavior:smooth}
 .section.in,.hero.in{transform:none}
 .section,.hero{transition:opacity .7s ease,transform .7s ease}
 .section,.hero{transition:opacity .6s ease,transform .6s ease}
+
+.repo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:18px}.repo-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 14px;background:var(--accent);color:#10140b;text-decoration:none;font-size:12px;font-weight:700;border-radius:3px}.social-circles{gap:14px}.social-circles a{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--text);background:var(--panel)}.social-circles a:hover{color:var(--accent);border-color:var(--accent)}
