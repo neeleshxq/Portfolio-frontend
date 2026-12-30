@@ -767,3 +767,11 @@
 .product-root .story .reveal{transition:opacity .4s ease,transform .4s ease}
 .product-root .story .reveal{transform:translateY(8px)}
 .product-root .story .reveal.in{transform:none}
+.product-root .fullwork{font-size:13.5px;line-height:1.6;background:var(--panel);border:1px solid var(--line,#dfe4df);border-radius:8px;padding:12px 14px}
+.product-root .fullwork b{color:var(--lime,#4c7e19)}
+.product-root .fullwork a{color:var(--lime,#4c7e19);font-weight:700}
+@media(max-width:700px){
+.product-root .overview>*:nth-child(1){order:1}.product-root .overview>*:nth-child(2){order:2}
+.product-root .overview>*:nth-child(5){order:3}.product-root .overview>*:nth-child(3){order:4}
+.product-root .overview>*:nth-child(4){order:5}.product-root .overview>*:nth-child(6){order:6}
+}
