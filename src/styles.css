@@ -45,3 +45,6 @@ html{scroll-behavior:smooth}
 .primary-btn:active,.repo-btn:active,.filters button.active:active{transform:translateY(-2px);filter:brightness(1.15)}
 .text-btn:active,.filters button:active,.social-circles a:active,.product-root .backbtn:active,.product-root .nextbtn:active,.product-root .ghost:active{transform:translateY(-2px);color:var(--accent);border-color:var(--accent)}
 .navlinks a:active::after{transform:scaleX(1)}
+
+.actions .text-btn{border:1px solid var(--line);padding:14px 18px;border-radius:3px;font-weight:700;background:transparent}
+@media(max-width:640px){.actions{gap:12px}.actions .text-btn{padding:12px 14px}.actions .text-btn:nth-child(3){padding-left:14px}}
