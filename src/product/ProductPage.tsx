@@ -75,7 +75,7 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
 
     // Scroll reveal inside the case-study pages.
     const revealEls = root.querySelectorAll<HTMLElement>(
-      ".story .scene > *:not(.split2), .story .split2 > *",
+      ".hero > *, .sec > *, .story .scene > *:not(.split2), .story .split2 > *",
     );
     revealEls.forEach((el) => el.classList.add("reveal"));
     let revealIO: IntersectionObserver | null = null;
