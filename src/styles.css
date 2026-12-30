@@ -36,12 +36,12 @@ html{scroll-behavior:smooth}
 .navlinks a{position:relative}
 .navlinks a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
 @media(hover:hover){
-.project-card:hover,.experience-card:hover,.skill-card:hover,.product-root .ocard:hover,.product-root .card:hover,.product-root .tile:hover,.product-root .artcard:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.project-card:hover,.experience-card:hover,.skill-card:hover,.product-root .ocard:hover,.product-root .card:hover,.product-root .tile:hover,.product-root .artcard:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.14)}
 .primary-btn:hover,.repo-btn:hover,.filters button.active:hover{transform:translateY(-2px);filter:brightness(1.15)}
 .text-btn:hover,.filters button:hover,.social-circles a:hover,.product-root .backbtn:hover,.product-root .nextbtn:hover,.product-root .ghost:hover{transform:translateY(-2px);color:var(--accent);border-color:var(--accent)}
 .navlinks a:hover::after{transform:scaleX(1)}
 }
-.project-card:active,.experience-card:active,.skill-card:active,.product-root .ocard:active,.product-root .card:active,.product-root .tile:active,.product-root .artcard:active{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.project-card:active,.experience-card:active,.skill-card:active,.product-root .ocard:active,.product-root .card:active,.product-root .tile:active,.product-root .artcard:active{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.14)}
 .primary-btn:active,.repo-btn:active,.filters button.active:active{transform:translateY(-2px);filter:brightness(1.15)}
 .text-btn:active,.filters button:active,.social-circles a:active,.product-root .backbtn:active,.product-root .nextbtn:active,.product-root .ghost:active{transform:translateY(-2px);color:var(--accent);border-color:var(--accent)}
 .navlinks a:active::after{transform:scaleX(1)}
