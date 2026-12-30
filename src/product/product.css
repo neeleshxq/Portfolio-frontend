@@ -767,3 +767,6 @@
 .product-root .story .reveal{transition:opacity .4s ease,transform .4s ease}
 .product-root .story .reveal{transform:translateY(8px)}
 .product-root .story .reveal.in{transform:none}
+.product-root .tiles .tile{min-width:0}
+.product-root .tiles .tile .big{overflow-wrap:break-word}
+@media(max-width:860px){.product-root .tiles{grid-template-columns:1fr 1fr 1fr!important}.product-root .tile{padding:14px}.product-root .tile .big{font-size:clamp(20px,6vw,34px)}}

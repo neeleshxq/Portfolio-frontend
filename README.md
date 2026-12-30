@@ -25,8 +25,12 @@ Personal portfolio built with **React, TypeScript, and Vite**, showcasing my tec
 - Project search functionality
 - Product page with two case studies: Blinkit ReturnSync and OYO Arrival Assist
 - Dark / light theme toggle
-- Scroll fade-in reveal on every page and card
-- Simple smooth scrolling for nav and buttons
+- Scroll fade-in + slide-up reveal on every page, section and card (plays once)
+- Faster, subtler reveal inside case studies (0.4s fade, 8px rise)
+- Simple smooth scrolling for nav, Explore my work and Back to top
+- Interactive case-study widgets: ReturnSync free/paid toggle and price slider, Arrival Assist guest flow
+- Live demo and repository links on project cards
+- Resume button linking to the latest resume
 - Typed project data and interfaces
 - Modern UI and styling
 
