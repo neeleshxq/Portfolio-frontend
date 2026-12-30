@@ -143,7 +143,7 @@ function App() {
 
         <section className="section education">
           <div className="section-kicker">05 / EDUCATION</div>
-          <div className="education-row"><div><h3>Indian Institute of Technology, Mandi</h3><p>B.Tech. · Engineering Physics</p></div><div className="edu-right">2023 — 2027<br/><strong>CGPA 7.2 / 10</strong></div></div>
+          <div className="education-row"><div><h3>Indian Institute of Technology, Mandi</h3><p>B.Tech. · Engineering Physics</p></div><div className="edu-right">2023 — 2027<br/><strong>CGPA 8.2 / 10</strong></div></div>
         </section>
 
         <section className="section contact" id="contact">
