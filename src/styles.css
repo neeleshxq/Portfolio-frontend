@@ -66,3 +66,7 @@ html{scroll-behavior:smooth}
 }
 
 @media(max-width:700px){.navlinks.open a{font:500 20px Manrope;padding:14px 0}}
+.project-card>p{font-size:15px}
+.outcome{font-size:13.5px}
+.skill-card p{font-size:15px}
+.experience-card ul{font-size:15px}
