@@ -68,7 +68,7 @@ function App() {
     } else {
       event.preventDefault();
       window.history.pushState(null, "", href);
-      const el=document.querySelector(href); if(el){ const y=el.getBoundingClientRect().top+window.scrollY; window.scrollTo({top:y,behavior:"smooth"}); }
+      const el=document.querySelector(href); if(el){ const y=el.getBoundingClientRect().top+window.scrollY; const start=window.scrollY; const dist=y-start; const t0=performance.now(); const step=(t:number)=>{ const k=Math.min(1,(t-t0)/700); const e=1-Math.pow(1-k,3); window.scrollTo(0,start+dist*e); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
     }
   };
 

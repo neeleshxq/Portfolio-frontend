@@ -75,7 +75,7 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
 
     // Scroll reveal inside the case-study pages.
     const revealEls = root.querySelectorAll<HTMLElement>(
-      ".hero > *, .sec > *, .story .scene > *:not(.split2), .story .split2 > *",
+      ".hero > *, .sec > .sec-k, .overview > *, .story .scene > *:not(.split2), .story .split2 > *",
     );
     revealEls.forEach((el) => el.classList.add("reveal"));
     let revealIO: IntersectionObserver | null = null;
@@ -88,7 +88,7 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
             revealIO?.unobserve(entry.target);
           });
         },
-        { threshold: 0.05, rootMargin: "0px 0px -12% 0px" },
+        { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
       );
       revealEls.forEach((el) => revealIO?.observe(el));
     } else {
