@@ -56,6 +56,11 @@ function App() {
     return () => io.disconnect();
   }, [path]);
 
+  const smoothTo = (target: number): void => {
+    const start = window.scrollY; const dist = target - start; const t0 = performance.now();
+    const step = (t: number) => { const k = Math.min(1, (t - t0) / 900); const e = k < .5 ? 4*k*k*k : 1 - Math.pow(-2*k + 2, 3) / 2; window.scrollTo(0, start + dist * e); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
   const handleNavClick = (href: string) => (event: React.MouseEvent): void => {
     closeMenu();
     if (href.startsWith("/")) {
@@ -68,7 +73,7 @@ function App() {
     } else {
       event.preventDefault();
       window.history.pushState(null, "", href);
-      const el=document.querySelector(href); if(el){ const y=el.getBoundingClientRect().top+window.scrollY; const start=window.scrollY; const dist=y-start; const t0=performance.now(); const step=(t:number)=>{ const k=Math.min(1,(t-t0)/700); const e=1-Math.pow(1-k,3); window.scrollTo(0,start+dist*e); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+      const el=document.querySelector(href); if(el) smoothTo(el.getBoundingClientRect().top + window.scrollY);
     }
   };
 
@@ -98,7 +103,7 @@ function App() {
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build software<br/>with data & AI.</h1>
           <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
           <div className="actions">
-            <a className="primary-btn" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
+            <a className="primary-btn" href="#projects" onClick={handleNavClick("#projects")}>Explore my work <ArrowUpRight size={17}/></a>
             <a className="text-btn" href="/product" onClick={(e) => { e.preventDefault(); navigate("/product"); }}>Product work <ArrowUpRight size={16}/></a>
             <a className="text-btn" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={16}/></a>
             <a className="text-btn" href="https://drive.google.com/file/d/1LNiqkwAL1Gks3iJBT9PkUD6ciMK5NNsl/view?usp=drivesdk" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={16}/></a>
@@ -166,7 +171,7 @@ function App() {
         </section>
       </main>
       )}
-      <footer><span>© 2026 Neelesh Choudhary</span><span>DESIGNED & BUILT WITH REACT</span><a href="#home" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>BACK TO TOP ↑</a></footer>
+      <footer><span>© 2026 Neelesh Choudhary</span><span>DESIGNED & BUILT WITH REACT</span><a href="#home" onClick={(e) => { e.preventDefault(); smoothTo(0); }}>BACK TO TOP ↑</a></footer>
     </div>
   );
 }
