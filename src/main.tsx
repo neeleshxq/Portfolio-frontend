@@ -56,11 +56,7 @@ function App() {
     return () => io.disconnect();
   }, [path]);
 
-  const smoothTo = (target: number): void => {
-    const start = window.scrollY; const dist = target - start; const t0 = performance.now();
-    const step = (t: number) => { const k = Math.min(1, (t - t0) / 600); const e = 1 - Math.pow(1 - k, 3); window.scrollTo(0, start + dist * e); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  };
+  const smoothTo = (target: number): void => { window.scrollTo({ top: target, behavior: "smooth" }); };
   const handleNavClick = (href: string) => (event: React.MouseEvent): void => {
     closeMenu();
     if (href.startsWith("/")) {
