@@ -60,3 +60,7 @@ html{scroll-behavior:smooth}
 .navlinks.open a::after{display:none}
 .navlinks.open .menu-cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:16px 20px;background:var(--accent);color:#10140b;font:700 15px 'DM Sans';letter-spacing:0;border-bottom:0;border-radius:3px;align-self:flex-start}
 }
+@media(max-width:700px){
+.navlinks.open a{font-size:24px;padding:12px 0}
+.navlinks.open .menu-cta{margin-top:auto;align-self:stretch;justify-content:center;padding:17px 20px;border-radius:999px;font-size:15px}
+}
