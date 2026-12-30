@@ -16,7 +16,7 @@ export const projects: Project[] = [
     description: "A modular text-to-video pipeline using diffusion transformers and VAE-based latent representations, with spatial-temporal attention.",
     tags: ["PyTorch", "Diffusion Models", "VAE", "Transformers"],
     outcome: "25% improvement in temporal consistency (as reported in project evaluation)",
-    link: "https://github.com/neeleshxq"
+    link: "https://github.com/neeleshxq/MNIST-diffusion-pipeline"
   },
   {
     no: "03", category: "COMPUTER VISION", title: "FlakeScope – MoS₂ Image Segmentation",
@@ -30,14 +30,14 @@ export const projects: Project[] = [
     description: "A personalized Top-K recommender combining collaborative filtering, TF-IDF content features and a LightGBM ranking model.",
     tags: ["Python", "TF-IDF", "LightGBM", "Learning-to-Rank"],
     outcome: "Evaluated with temporal Precision@K, Recall@K and NDCG@K",
-    link: "https://github.com/neeleshxq"
+    link: "https://github.com/neeleshxq/hybrid-movie-recommender"
   },
   {
     no: "05", category: "MACHINE LEARNING", title: "Retail Sales Analytics & Forecasting",
     description: "An end-to-end Walmart store-level sales forecasting pipeline using lag features, rolling windows and an LSTM model.",
     tags: ["TensorFlow", "LSTM", "Time Series", "Pandas"],
     outcome: "WAPE 12.70% · R² 0.9733 · RMSE 3572.45",
-    link: "https://github.com/neeleshxq"
+    link: "https://github.com/neeleshxq/Walmart_Sales_Analytics_Forecasting"
   }
 ];
 
