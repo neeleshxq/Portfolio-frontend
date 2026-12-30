@@ -16,11 +16,17 @@ Personal portfolio built with **React, TypeScript, and Vite**, showcasing techni
 ## Features
 
 ### Portfolio
-- Responsive design for desktop and mobile
+- Responsive portfolio design for desktop and mobile
+- TypeScript-powered React components
+- Reusable and strongly typed components
+- Project showcase
+- Project category filtering
+- Project search functionality
 - Dark / light theme toggle
-- Project showcase with category filtering and search
 - Live demo and repository links on project cards
 - Resume button linking to the latest resume
+- Typed project data and interfaces
+- Modern UI and styling
 
 ### Product Case Studies
 - Separate Product page with two case studies:
