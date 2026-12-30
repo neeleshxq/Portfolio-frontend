@@ -58,7 +58,7 @@ function App() {
 
   const smoothTo = (target: number): void => {
     const start = window.scrollY; const dist = target - start; const t0 = performance.now();
-    const step = (t: number) => { const k = Math.min(1, (t - t0) / 900); const e = k < .5 ? 4*k*k*k : 1 - Math.pow(-2*k + 2, 3) / 2; window.scrollTo(0, start + dist * e); if (k < 1) requestAnimationFrame(step); };
+    const step = (t: number) => { const k = Math.min(1, (t - t0) / 600); const e = 1 - Math.pow(1 - k, 3); window.scrollTo(0, start + dist * e); if (k < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   };
   const handleNavClick = (href: string) => (event: React.MouseEvent): void => {
