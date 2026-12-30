@@ -70,3 +70,7 @@ html{scroll-behavior:smooth}
 .outcome{font-size:13.5px}
 .skill-card p{font-size:15px}
 .experience-card ul{font-size:15px}
+.project-card>p{font-size:13px}
+.outcome{font-size:12px}
+.skill-card p{font-size:13px}
+.experience-card ul{font-size:14px}
