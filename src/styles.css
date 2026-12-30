@@ -4,3 +4,7 @@
 .search{width:100%;max-width:340px;display:block;margin-bottom:14px;background:transparent;border:1px solid var(--line);color:var(--text);padding:10px 12px;border-radius:2px;font:11px 'DM Mono',monospace;letter-spacing:.08em;outline:none}.search::placeholder{color:var(--muted)}.search:focus{border-color:var(--accent)}.no-results{color:var(--muted);font-size:13px;margin:6px 0 0}
 .actions{flex-wrap:wrap}
 @media(max-width:640px){.hero{padding-top:60px}.actions{display:grid;grid-template-columns:auto auto;gap:16px 24px;align-items:center;justify-content:start}.actions>*{white-space:nowrap;justify-content:flex-start;text-align:left}.actions .primary-btn{padding:13px 15px}.actions .text-btn:nth-child(3){padding-left:15px}}
+html{scroll-behavior:smooth}
+.section,.hero{animation:fadeUp .7s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.section,.hero{animation:none}}
