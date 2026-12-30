@@ -48,3 +48,5 @@ html{scroll-behavior:smooth}
 
 .actions .text-btn{border:1px solid var(--line);padding:14px 18px;border-radius:3px;font-weight:700;background:transparent}
 @media(max-width:640px){.actions{gap:12px}.actions .text-btn{padding:12px 14px}.actions .text-btn:nth-child(3){padding-left:14px}}
+
+.actions .text-btn:hover,.actions .text-btn:active{border-color:var(--accent);color:var(--accent)}
