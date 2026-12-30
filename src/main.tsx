@@ -68,7 +68,7 @@ function App() {
     } else {
       event.preventDefault();
       window.history.pushState(null, "", href);
-      document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
+      const el=document.querySelector(href); if(el){ const y=el.getBoundingClientRect().top+window.scrollY; window.scrollTo({top:y,behavior:"smooth"}); }
     }
   };
 

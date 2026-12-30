@@ -88,7 +88,7 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
             revealIO?.unobserve(entry.target);
           });
         },
-        { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
+        { threshold: 0.05, rootMargin: "0px 0px -12% 0px" },
       );
       revealEls.forEach((el) => revealIO?.observe(el));
     } else {
