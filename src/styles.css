@@ -29,3 +29,19 @@ html{scroll-behavior:smooth}
 .repo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:18px}.repo-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 14px;background:var(--accent);color:#10140b;text-decoration:none;font-size:12px;font-weight:700;border-radius:3px}.social-circles{gap:14px}.social-circles a{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--text);background:var(--panel)}.social-circles a:hover{color:var(--accent);border-color:var(--accent)}
 
 @media(max-width:700px){.nav .brand{margin-right:auto}.nav .theme{order:2;margin-left:0}.nav .mobile-menu{order:3;margin-left:14px}}
+
+/* Hover (desktop) + press (phone) effects, all pages */
+.project-card,.experience-card,.skill-card,.product-root .ocard,.product-root .card,.product-root .tile,.product-root .artcard{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.primary-btn,.repo-btn,.text-btn,.filters button,.social-circles a,.product-root .backbtn,.product-root .nextbtn,.product-root .ghost{transition:transform .2s ease,filter .2s ease,color .2s ease,border-color .2s ease}
+.navlinks a{position:relative}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+@media(hover:hover){
+.project-card:hover,.experience-card:hover,.skill-card:hover,.product-root .ocard:hover,.product-root .card:hover,.product-root .tile:hover,.product-root .artcard:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.primary-btn:hover,.repo-btn:hover,.filters button.active:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.text-btn:hover,.filters button:hover,.social-circles a:hover,.product-root .backbtn:hover,.product-root .nextbtn:hover,.product-root .ghost:hover{transform:translateY(-2px);color:var(--accent);border-color:var(--accent)}
+.navlinks a:hover::after{transform:scaleX(1)}
+}
+.project-card:active,.experience-card:active,.skill-card:active,.product-root .ocard:active,.product-root .card:active,.product-root .tile:active,.product-root .artcard:active{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.primary-btn:active,.repo-btn:active,.filters button.active:active{transform:translateY(-2px);filter:brightness(1.15)}
+.text-btn:active,.filters button:active,.social-circles a:active,.product-root .backbtn:active,.product-root .nextbtn:active,.product-root .ghost:active{transform:translateY(-2px);color:var(--accent);border-color:var(--accent)}
+.navlinks a:active::after{transform:scaleX(1)}
