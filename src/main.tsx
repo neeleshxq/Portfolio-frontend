@@ -65,6 +65,10 @@ function App() {
       event.preventDefault();
       window.history.pushState(null, "", `/${href}`);
       setPath("/");
+    } else {
+      event.preventDefault();
+      window.history.pushState(null, "", href);
+      document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
     }
   };
 

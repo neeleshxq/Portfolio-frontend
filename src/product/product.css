@@ -761,3 +761,6 @@
 @media(max-width:860px){.product-root .hero{padding-bottom:24px}.product-root .sec{padding:24px 0}}
 .product-root .hero{min-height:0}
 .product-root .reveal.in{animation:revealIn .6s cubic-bezier(.2,.7,.2,1)}
+.product-root .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.product-root .reveal.in{opacity:1;transform:none;animation:none}
+@media(prefers-reduced-motion:reduce){.product-root .reveal{opacity:1;transform:none;transition:none}}
