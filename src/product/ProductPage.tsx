@@ -88,7 +88,7 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
             revealIO?.unobserve(entry.target);
           });
         },
-        { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
+        route === "/product/blinkit-returnsync" ? { threshold: 0, rootMargin: "0px 0px -60px 0px" } : { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
       );
       revealEls.forEach((el) => revealIO?.observe(el));
     } else {
