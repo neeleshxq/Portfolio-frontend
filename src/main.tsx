@@ -106,7 +106,6 @@ function App() {
             <a className="text-btn" href="https://drive.google.com/file/d/1LNiqkwAL1Gks3iJBT9PkUD6ciMK5NNsl/view?usp=drivesdk" target="_blank" rel="noreferrer">Resume <ArrowUpRight size={16}/></a>
           </div>
           <div className="hero-meta"><span>INDIA</span><i className="dot" style={{background:"var(--accent)",boxShadow:"0 0 12px var(--accent)"}}/> <span>IIT MANDI</span><i className="dot" style={{background:"var(--accent)",boxShadow:"0 0 12px var(--accent)"}}/><span>B.TECH 2027</span></div>
-          <div className="hero-meta" style={{marginTop:"6px"}}><span>SDE / AI/ML / FDE</span></div>
           <div className="scroll-note">SCROLL TO EXPLORE ↓</div>
         </section>
 
