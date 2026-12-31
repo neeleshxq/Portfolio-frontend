@@ -792,3 +792,4 @@
 .product-root .case-head b{font-size:21px}
 .product-root .case-kicker{color:var(--lime)}
 .product-root .kicker{font-size:11px}
+@media(max-width:760px){.product-root .ocard.oy .oy-phone{width:186px}}
