@@ -96,3 +96,4 @@ html{scroll-behavior:smooth}
 .tags span{border-radius:999px;padding:6px 11px}
 .filters button{border-radius:999px}
 .search{border-radius:12px}
+.primary-btn,.repo-btn,.actions .text-btn,.desk-cta{justify-content:center;text-align:center}
