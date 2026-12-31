@@ -136,3 +136,7 @@ html{scroll-behavior:smooth}
 @keyframes scrollCircle{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
 .scroll-note{bottom:11px}
 .scroll-note{bottom:12px}
+.scroll-circle{width:24px;height:38px;border-radius:999px;animation:none}
+.scroll-circle svg{display:none}
+.scroll-circle::after{content:'';width:5px;height:5px;border-radius:50%;background:var(--accent);animation:scrollDotMove 1.8s ease-in-out infinite}
+@keyframes scrollDotMove{0%{transform:translateY(-8px);opacity:0}30%{opacity:1}100%{transform:translateY(10px);opacity:0}}
