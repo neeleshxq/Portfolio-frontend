@@ -793,3 +793,7 @@
 .product-root .case-kicker{color:var(--lime)}
 .product-root .kicker{font-size:11px}
 @media(max-width:760px){.product-root .ocard.oy .oy-phone{width:186px}}
+.product-root{font-family:'DM Sans',sans-serif}
+.product-root h1,.product-root h2{font-family:Manrope,sans-serif}
+.product-root .kicker,.product-root .case-kicker,.product-root .case-tags span{font-family:'DM Mono',monospace}
+.product-root .ocard,.product-root .ocard *{font-family:Archivo,sans-serif!important}
