@@ -151,3 +151,5 @@ html{scroll-behavior:smooth}
 .navlinks a{font-size:15px}
 .navlinks a:hover{color:var(--text)}
 .brand{font-size:26px}
+.product-scroll{position:static;transform:none;margin-top:36px}
+@media(max-width:700px){.product-scroll{display:none!important}}
