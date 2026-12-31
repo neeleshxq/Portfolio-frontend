@@ -800,3 +800,4 @@
 .product-root .story,.product-root .story *{font-family:Archivo,sans-serif!important}
 @media(max-width:760px){.product-root .ocard.oy .oy-phone{width:178px}}
 .product-root .lede{margin-left:auto;margin-right:auto}
+.product-root h1{margin-bottom:24px}
