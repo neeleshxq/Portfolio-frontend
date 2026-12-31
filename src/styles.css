@@ -133,3 +133,4 @@ html{scroll-behavior:smooth}
 .scroll-circle{border-width:1px}
 .scroll-note{bottom:8px}
 .scroll-note{bottom:10px}
+@keyframes scrollCircle{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
