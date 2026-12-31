@@ -108,3 +108,5 @@ html{scroll-behavior:smooth}
 .hero-meta{justify-content:center}
 @media(max-width:760px){.hero .actions{justify-content:center}}
 .hero .eyebrow{justify-content:flex-start}
+.eyebrow{font-size:12px}
+.product-root .kicker{font-size:12px}
