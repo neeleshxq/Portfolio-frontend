@@ -82,3 +82,4 @@ html{scroll-behavior:smooth}
 .tags span{color:var(--accent);font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 .desk-cta{display:inline-flex;align-items:center;gap:7px;margin-left:18px;padding:10px 18px;background:var(--accent);color:#10140b;font:700 13.5px 'DM Sans';border-radius:999px;text-decoration:none;white-space:nowrap}
 @media(max-width:760px){.desk-cta{display:none}}
+@media(min-width:761px){.navlinks{margin-left:auto}.theme{margin-left:28px}}
