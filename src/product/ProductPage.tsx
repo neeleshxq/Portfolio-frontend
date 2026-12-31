@@ -84,11 +84,13 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
         (entries) => {
           entries.forEach((entry) => {
             if (!entry.isIntersecting) return;
+            const need = entry.target.classList.contains("ocard") ? 0.08 : 0.15;
+            if (entry.intersectionRatio < need) return;
             entry.target.classList.add("in");
             revealIO?.unobserve(entry.target);
           });
         },
-        { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
+        { threshold: [0.08, 0.15], rootMargin: "0px 0px -8% 0px" },
       );
       revealEls.forEach((el) => revealIO?.observe(el));
     } else {
