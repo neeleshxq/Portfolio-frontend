@@ -88,8 +88,10 @@ function App() {
           ))}
           <a className="menu-cta" href="mailto:neeleshc995@gmail.com" onClick={closeMenu}>Get in touch <ArrowUpRight size={16}/></a>
         </nav>
-        <button className="theme" onClick={toggleTheme} aria-label="Toggle theme">{theme === "dark" ? <Sun size={18}/> : <Moon size={18}/>}</button>
-        <a className="desk-cta" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={15}/></a>
+        <div className="nav-right">
+          <button className="theme" onClick={toggleTheme} aria-label="Toggle theme">{theme === "dark" ? <Sun size={18}/> : <Moon size={18}/>}</button>
+          <a className="desk-cta" href="mailto:neeleshc995@gmail.com">Get in touch <ArrowUpRight size={15}/></a>
+        </div>
       </header>
 
       {productRoute ? (
