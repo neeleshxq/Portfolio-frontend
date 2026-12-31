@@ -110,3 +110,7 @@ html{scroll-behavior:smooth}
 .hero .eyebrow{justify-content:flex-start}
 .eyebrow{font-size:12px}
 .product-root .kicker{font-size:12px}
+.scroll-note{right:50%;transform:translateX(50%)}
+.scroll-dot{display:block;width:24px;height:38px;border:2px solid var(--muted);border-radius:999px;position:relative}
+.scroll-dot:after{content:"";position:absolute;left:50%;top:7px;width:5px;height:5px;border-radius:50%;background:var(--accent);transform:translateX(-50%);animation:scrollDot 1.8s ease-in-out infinite}
+@keyframes scrollDot{0%,100%{transform:translate(-50%,0);opacity:1}50%{transform:translate(-50%,14px);opacity:.3}}
