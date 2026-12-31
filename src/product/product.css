@@ -792,3 +792,6 @@
 .product-root .case-head b{font-size:21px}
 .product-root .case-kicker{color:var(--lime)}
 .product-root .kicker{font-size:11px}
+.product-root{font-family:'DM Sans',sans-serif}
+.product-root h1,.product-root h2,.product-root h3{font-family:Manrope,sans-serif}
+.product-root .kicker,.product-root .case-kicker,.product-root .case-tags span{font-family:'DM Mono',monospace}
