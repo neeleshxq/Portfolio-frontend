@@ -89,3 +89,5 @@ html{scroll-behavior:smooth}
 .desk-cta{margin-left:0}
 @media(min-width:761px){.nav{display:flex;position:relative}.navlinks{position:static;transform:none;margin-left:0}.theme{margin-left:0}}
 @media(max-width:760px){.nav-right{order:2;margin-left:auto}.mobile-menu{order:3}}
+@media(hover:hover){.desk-cta{transition:transform .25s ease,filter .25s ease}.desk-cta:hover{transform:translateY(-2px);filter:brightness(1.15)}.theme{transition:transform .25s ease,color .25s ease}.theme:hover{transform:translateY(-2px);color:var(--accent)}}
+.desk-cta:active{transform:translateY(-1px);filter:brightness(1.15)}
