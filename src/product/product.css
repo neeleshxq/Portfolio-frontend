@@ -788,3 +788,4 @@
 .product-root .case-tags span{font-size:11px;padding:6px 10px}
 .product-root .case-head{align-items:flex-start}
 .product-root .btn{border-radius:8px}
+.product-root .case-kicker{font:11px "DM Mono",monospace;letter-spacing:.08em;color:var(--mut);margin-bottom:6px;opacity:1}
