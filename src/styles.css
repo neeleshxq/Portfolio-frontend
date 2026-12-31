@@ -120,3 +120,7 @@ html{scroll-behavior:smooth}
 @media(min-width:761px){.hero-meta{margin-top:24px}}
 .scroll-circle{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:2px solid var(--line);border-radius:50%;color:var(--accent);font-size:18px;animation:scrollCircle 1.8s ease-in-out infinite}
 @keyframes scrollCircle{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.scroll-note{bottom:28px}
+.site.light .scroll-circle{background:#fff}
+.scroll-circle{background:var(--panel)}
+.scroll-note{bottom:20px}
