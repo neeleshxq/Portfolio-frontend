@@ -124,3 +124,4 @@ html{scroll-behavior:smooth}
 .site.light .scroll-circle{background:#fff}
 .scroll-circle{background:var(--panel)}
 .scroll-note{bottom:20px}
+.scroll-note{bottom:12px}
