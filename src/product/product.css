@@ -790,3 +790,4 @@
 .product-root .btn{border-radius:8px}
 .product-root .case-kicker{font:11px "DM Mono",monospace;letter-spacing:.08em;color:var(--mut);margin-bottom:6px;opacity:1}
 .product-root .case-head b{font-size:21px}
+.product-root .case-kicker{color:var(--lime)}
