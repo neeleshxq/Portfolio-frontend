@@ -86,6 +86,13 @@ export function ProductPage({ route, navigate }: { route: ProductRoute; navigate
             if (!entry.isIntersecting) return;
             entry.target.classList.add("in");
             revealIO?.unobserve(entry.target);
+            // Blinkit heading and card fade in together.
+            const heads = root.querySelectorAll(".overview .case-head");
+            if (entry.target === heads[0]) {
+              const card = root.querySelector(".overview .ocard.bk");
+              card?.classList.add("in");
+              if (card) revealIO?.unobserve(card);
+            }
           });
         },
         { threshold: 0.15, rootMargin: "0px 0px -8% 0px" },
