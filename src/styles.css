@@ -153,3 +153,4 @@ html{scroll-behavior:smooth}
 .brand{font-size:26px}
 .product-scroll{position:static;transform:none;margin-top:36px}
 @media(max-width:700px){.product-scroll{display:none!important}}
+.navlinks a{font-size:14px}
