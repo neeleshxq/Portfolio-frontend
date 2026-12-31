@@ -797,3 +797,4 @@
 .product-root .kicker,.product-root .case-kicker,.product-root .case-tags span{font-family:'DM Mono',monospace}
 .product-root .ocard,.product-root .oy-phone,.product-root .bk-phone{font-family:Archivo,sans-serif}
 .product-root .ocard h3,.product-root .oy-phone h6,.product-root .bk-phone h6{font-family:Archivo,sans-serif}
+.product-root .ocard *{font-family:Archivo,sans-serif!important}
