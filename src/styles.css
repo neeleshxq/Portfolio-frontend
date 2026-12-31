@@ -127,3 +127,4 @@ html{scroll-behavior:smooth}
 .scroll-note{bottom:12px}
 .scroll-circle{width:58px;height:58px;border-width:1.5px;animation-duration:2.5s}
 @keyframes scrollCircle{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.scroll-circle{width:48px;height:48px;animation-duration:1.8s}
