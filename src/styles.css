@@ -107,3 +107,4 @@ html{scroll-behavior:smooth}
 .hero .actions{justify-content:center}
 .hero-meta{justify-content:center}
 @media(max-width:760px){.hero .actions{justify-content:center}}
+.hero .eyebrow{justify-content:flex-start}
