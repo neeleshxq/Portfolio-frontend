@@ -99,3 +99,4 @@ html{scroll-behavior:smooth}
 .primary-btn,.repo-btn,.actions .text-btn,.desk-cta{justify-content:center;text-align:center}
 .actions>*{justify-content:center!important;text-align:center!important}
 .primary-btn,.repo-btn,.actions .text-btn{border-radius:8px}
+.filters button{border-radius:8px}
