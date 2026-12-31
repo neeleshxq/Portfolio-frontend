@@ -799,3 +799,4 @@
 .product-root .ocard,.product-root .ocard *{font-family:Archivo,sans-serif!important}
 .product-root .story,.product-root .story *{font-family:Archivo,sans-serif!important}
 @media(max-width:760px){.product-root .ocard.oy .oy-phone{width:178px}}
+.product-root .lede{margin-left:auto;margin-right:auto}
