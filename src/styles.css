@@ -183,3 +183,5 @@ html{scroll-behavior:smooth}
 .is-product .home-hero::after{display:none}
 
 /* Home hero background rules must use .home-hero, never bare .hero (Product hero shares .hero). */
+
+.home-hero{touch-action:pan-y}

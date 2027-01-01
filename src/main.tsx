@@ -4,7 +4,7 @@ import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide
 import { FilterBar } from "./components/FilterBar";
 import { ProjectCard } from "./components/ProjectCard";
 import { SearchBar } from "./components/SearchBar";
-import HeroAurora from "./components/HeroAurora";
+import HeroFolds from "./components/HeroFolds";
 import { filterOptions, navItems, projects, skills } from "./data";
 import { filterProjects } from "./utils/filterProjects";
 import type { Filter, Theme } from "./types";
@@ -100,7 +100,7 @@ function App() {
       ) : (
       <main>
         <section className="hero home-hero section" id="home">
-          <HeroAurora theme={theme} />
+          <HeroFolds theme={theme} />
           <div className="eyebrow"><span className="dot"/> OPEN TO SDE & AI/ML OPPORTUNITIES</div>
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build <span className="sw">software</span><br/>with data & AI.</h1>
           <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
