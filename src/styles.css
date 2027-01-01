@@ -178,4 +178,4 @@ html{scroll-behavior:smooth}
 .home-hero>*:not(.hero-aurora){position:relative;z-index:1}
 .home-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg))}
 .home-hero .eyebrow{color:var(--text);font-weight:600}
-.home-hero .scroll-note{bottom:12px}
+.home-hero{min-height:760px}.home-hero .scroll-note{bottom:12px}
