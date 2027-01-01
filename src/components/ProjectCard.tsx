@@ -7,7 +7,7 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project: p }: ProjectCardProps) {
   return (
-    <article className="project-card">
+    <article className="project-card" data-no={p.no}>
       <div className="project-top"><span>{p.no} / {p.category}</span></div>
       <h3>{p.title}</h3><p>{p.description}</p>
       <div className="tags">{p.tags.map(t => <span key={t}>{t}</span>)}</div>
