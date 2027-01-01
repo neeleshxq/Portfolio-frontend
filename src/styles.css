@@ -179,5 +179,5 @@ html{scroll-behavior:smooth}
 .hero .eyebrow{color:var(--ink);font-weight:600}
 
 .site.is-product .nav{border-bottom-color:var(--line);margin-bottom:0}
-.is-product .hero{overflow:visible;padding-top:0}
+.is-product .hero{overflow:visible}
 .is-product .hero::after{display:none}
