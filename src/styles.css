@@ -184,3 +184,5 @@ main{position:relative;z-index:1}
 /* Eyebrow + Get in touch match Space / Resume button */
 .eyebrow{color:var(--text);font-weight:600}
 .desk-cta{background:transparent;color:var(--text);border:1px solid var(--line)}
+
+.scroll-label{color:var(--text);font-weight:600}
