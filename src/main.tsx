@@ -99,7 +99,7 @@ function App() {
         <ProductPage route={productRoute} navigate={navigate} />
       ) : (
       <main>
-        <section className="hero section" id="home">
+        <section className="hero home-hero section" id="home">
           <HeroAurora theme={theme} />
           <div className="eyebrow"><span className="dot"/> OPEN TO SDE & AI/ML OPPORTUNITIES</div>
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build <span className="sw">software</span><br/>with data & AI.</h1>
