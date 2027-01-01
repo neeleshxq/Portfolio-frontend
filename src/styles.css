@@ -186,3 +186,8 @@ html{scroll-behavior:smooth}
 @media(max-width:700px){.home-hero{margin-top:-66px;padding-top:136px}}
 
 /* Extend folds canvas into About, fade lower */
+/* Extend folds canvas into About, fade lower */
+.home-hero{overflow:visible}
+.home-hero .hero-aurora{height:calc(100% + 460px)}
+.home-hero::after{bottom:-460px;height:460px}
+.about{position:relative;z-index:1}
