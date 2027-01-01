@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide-react";
+import HeroFolds from "./components/HeroFolds";
 import { FilterBar } from "./components/FilterBar";
 import { ProjectCard } from "./components/ProjectCard";
 import { SearchBar } from "./components/SearchBar";
-import HeroFolds from "./components/HeroFolds";
 import { filterOptions, navItems, projects, skills } from "./data";
 import { filterProjects } from "./utils/filterProjects";
 import type { Filter, Theme } from "./types";
