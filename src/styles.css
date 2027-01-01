@@ -179,3 +179,8 @@ html{scroll-behavior:smooth}
 .home-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg))}
 .home-hero .eyebrow{color:var(--text);font-weight:600}
 .home-hero{min-height:760px}.home-hero .scroll-note{bottom:12px}
+
+/* Background behind top bar + hero, full window width */
+.home-hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-top:-76px;padding-top:166px}
+.home-hero>*:not(.hero-aurora){max-width:1008px;margin-left:auto;margin-right:auto}
+@media(max-width:700px){.home-hero{margin-top:-66px;padding-top:136px}}
