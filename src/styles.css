@@ -175,3 +175,4 @@ html{scroll-behavior:smooth}
 @media(max-width:700px){.nav{margin-bottom:-66px}.hero{padding-top:136px}}
 
 .hero{overflow:hidden}.hero-aurora{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}.hero>*:not(.hero-aurora){position:relative;z-index:1}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg))}
