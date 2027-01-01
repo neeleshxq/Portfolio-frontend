@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide-react";
 import HeroFolds from "./components/HeroFolds";
@@ -25,6 +25,7 @@ function App() {
   const [filter, setFilter] = useState<Filter>("ALL");
   const [query, setQuery] = useState<string>("");
   const [menuOpen, setMenuOpen] = useState<boolean>(false);
+  const siteRef = useRef<HTMLDivElement>(null);
 
   const navigate = useCallback((next: string): void => {
     if (next !== window.location.pathname || window.location.hash) window.history.pushState(null, "", next);
@@ -49,6 +50,26 @@ function App() {
       window.scrollTo({ top: 0, left: 0 });
     }
   }, [productRoute]);
+
+  useEffect(() => {
+    if (productRoute) return;
+    const hero = document.getElementById("home");
+    const site = siteRef.current;
+    if (!hero || !site) return;
+    const updateHeroBackgroundHeight = (): void => {
+      const main = hero.closest("main") as HTMLElement | null;
+      const heroBottom = (main?.offsetTop ?? 0) + hero.offsetTop + hero.offsetHeight;
+      site.style.setProperty("--hero-bg-height", `${heroBottom}px`);
+    };
+    updateHeroBackgroundHeight();
+    const resizeObserver = new ResizeObserver(updateHeroBackgroundHeight);
+    resizeObserver.observe(hero);
+    window.addEventListener("resize", updateHeroBackgroundHeight);
+    return () => {
+      resizeObserver.disconnect();
+      window.removeEventListener("resize", updateHeroBackgroundHeight);
+    };
+  }, [path, productRoute]);
 
   useEffect(() => {
     const els = document.querySelectorAll(".section, .hero");
@@ -79,7 +100,7 @@ function App() {
   const closeMenu = (): void => setMenuOpen(false);
 
   return (
-    <div className={`site ${theme}`}>
+    <div ref={siteRef} className={`site ${theme}`}>
       {!productRoute && <div className="bg-layer"><HeroFolds theme={theme} /><div className="bg-fade" /></div>}
       <header className="nav">
         <a className="brand" href="#home" onClick={handleNavClick("#home")}>NC<span>.</span></a>

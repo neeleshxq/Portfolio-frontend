@@ -114,10 +114,13 @@ void main() {
     let darkMix = themeRef.current === "dark" ? 1 : 0, raf = 0;
     const resize = () => { const r = canvas.getBoundingClientRect(); canvas.width = Math.max(1, Math.round(r.width)); canvas.height = Math.max(1, Math.round(r.height)); gl.viewport(0, 0, canvas.width, canvas.height); };
     resize(); window.addEventListener("resize", resize);
+    const resizeObserver = new ResizeObserver(resize);
+    resizeObserver.observe(section);
     const stamp = (clientX: number, clientY: number) => {
       const now = performance.now();
       const rect = canvas.getBoundingClientRect();
       const px = clientX - rect.left, py = clientY - rect.top;
+      if (px < 0 || px > rect.width || py < 0 || py > rect.height) { last = null; return; }
       if (!last) { last = { x: px, y: py }; lastTime = now; return; }
       const dx = px - last.x, dy = py - last.y;
       const dist = Math.sqrt(dx*dx + dy*dy);
@@ -167,7 +170,7 @@ void main() {
       raf = requestAnimationFrame(loop);
     };
     loop();
-    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", resize); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerdown", onDown); section.removeEventListener("pointerup", release); section.removeEventListener("pointercancel", release); section.removeEventListener("pointerleave", release); };
+    return () => { cancelAnimationFrame(raf); resizeObserver.disconnect(); window.removeEventListener("resize", resize); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerdown", onDown); section.removeEventListener("pointerup", release); section.removeEventListener("pointercancel", release); section.removeEventListener("pointerleave", release); };
   }, []);
   return <canvas ref={ref} className="hero-aurora" aria-hidden="true" />;
 }
