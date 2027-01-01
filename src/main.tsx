@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide-react";
+import HeroFolds from "./components/HeroFolds";
 import { FilterBar } from "./components/FilterBar";
 import { ProjectCard } from "./components/ProjectCard";
 import { SearchBar } from "./components/SearchBar";
@@ -79,6 +80,7 @@ function App() {
 
   return (
     <div className={`site ${theme}`}>
+      {!productRoute && <div className="bg-layer"><HeroFolds theme={theme} /><div className="bg-fade" /></div>}
       <header className="nav">
         <a className="brand" href="#home" onClick={handleNavClick("#home")}>NC<span>.</span></a>
         <button className="mobile-menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle menu">{menuOpen ? <X /> : <Menu />}</button>

@@ -172,3 +172,11 @@ html{scroll-behavior:smooth}
 .site.light .hero{background:none;animation:none}
 
 .nav{border-bottom:0}
+
+/* Background layer behind nav + hero + About */
+.site{position:relative}
+.bg-layer{position:absolute;top:0;left:0;right:0;height:1226px;z-index:0;pointer-events:none;overflow:hidden}
+.bg-layer .hero-aurora{position:absolute;inset:0;width:100%;height:100%}
+.bg-fade{position:absolute;left:0;right:0;bottom:0;height:460px;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--bg) 18%,transparent) 35%,color-mix(in srgb,var(--bg) 45%,transparent) 60%,color-mix(in srgb,var(--bg) 78%,transparent) 82%,var(--bg) 100%)}
+.nav{position:relative;z-index:2;background:transparent;border-bottom:0}
+main{position:relative;z-index:1}
