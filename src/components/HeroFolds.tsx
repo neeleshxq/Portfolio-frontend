@@ -62,8 +62,8 @@ void main() {
   float mask = trailMask(uv);
   vec2 wp = p + u_vel * mask * 0.045
           + vec2(noise(p * 1.4 + t * 0.3), noise(p * 1.4 + 7.0 - t * 0.25)) * mask * 0.035;
-  vec3 bgDark = vec3(0.016, 0.027, 0.039);
-  vec3 bgLight = vec3(0.969, 0.973, 0.949);
+  vec3 bgDark = vec3(0.043, 0.051, 0.063);
+  vec3 bgLight = vec3(0.969, 0.973, 0.961);
   vec2 nrm = vec2(0.616, 0.788);
   vec2 dirv = vec2(0.788, -0.616);
   float along = dot(wp, dirv);
