@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Github, Linkedin, Mail, ArrowUpRight, Moon, Sun, Menu, X } from "lucide-react";
-import HeroFolds from "./components/HeroFolds";
 import { FilterBar } from "./components/FilterBar";
 import { ProjectCard } from "./components/ProjectCard";
 import { SearchBar } from "./components/SearchBar";
@@ -99,8 +98,7 @@ function App() {
         <ProductPage route={productRoute} navigate={navigate} />
       ) : (
       <main>
-        <section className="hero home-hero section" id="home">
-          <HeroFolds theme={theme} />
+        <section className="hero section" id="home">
           <div className="eyebrow"><span className="dot"/> OPEN TO SDE & AI/ML OPPORTUNITIES</div>
           <h1>Hi, I'm <span>Neelesh</span>.<br/>I build <span className="sw">software</span><br/>with data & AI.</h1>
           <p className="hero-copy">Engineering Physics undergraduate at IIT Mandi, building practical software, machine learning systems and AI-powered products — and in the product thinking behind them.</p>
