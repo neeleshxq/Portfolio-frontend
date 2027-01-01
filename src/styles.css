@@ -180,3 +180,7 @@ html{scroll-behavior:smooth}
 .bg-fade{position:absolute;left:0;right:0;bottom:0;height:460px;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--bg) 18%,transparent) 35%,color-mix(in srgb,var(--bg) 45%,transparent) 60%,color-mix(in srgb,var(--bg) 78%,transparent) 82%,var(--bg) 100%)}
 .nav{position:relative;z-index:2;background:transparent;border-bottom:0}
 main{position:relative;z-index:1}
+
+/* Eyebrow + Get in touch match Space / Resume button */
+.eyebrow{color:var(--text);font-weight:600}
+.desk-cta{background:transparent;color:var(--text);border:1px solid var(--line)}
