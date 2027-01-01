@@ -176,9 +176,11 @@ html{scroll-behavior:smooth}
 /* Hero background: full width, behind top bar, into About */
 .nav{position:relative;z-index:60;background:transparent;border-bottom:0}
 .home-hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-top:-76px;padding-top:166px;min-height:766px;overflow:visible;touch-action:pan-y}
-.home-hero>*:not(.hero-aurora){max-width:1008px;margin-left:auto;margin-right:auto;position:relative;z-index:1}
+.home-hero>*:not(.hero-aurora):not(.scroll-note){max-width:1008px;margin-left:auto;margin-right:auto;position:relative;z-index:1}
 .home-hero .hero-aurora{position:absolute;top:0;left:0;width:100%;height:calc(100% + 460px);z-index:0;pointer-events:none}
 .home-hero::after{content:"";position:absolute;left:0;right:0;bottom:-460px;height:460px;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--bg) 18%,transparent) 35%,color-mix(in srgb,var(--bg) 45%,transparent) 60%,color-mix(in srgb,var(--bg) 78%,transparent) 82%,var(--bg) 100%)}
 .home-hero .scroll-note{left:50%;right:auto;transform:translateX(-50%);bottom:12px}
 .about{position:relative;z-index:1}
 @media(max-width:700px){.home-hero{margin-top:-66px;padding-top:136px}}
+
+html,body{overflow-x:hidden}
