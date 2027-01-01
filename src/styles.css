@@ -170,18 +170,12 @@ html{scroll-behavior:smooth}
 .site{--accent:#b6f36b}
 .project-card[data-no="02"],.project-card[data-no="03"],.project-card[data-no="04"]{--accent:#b6f36b}
 .site.light .hero{background:none;animation:none}
-.nav{border-bottom-color:transparent;margin-bottom:-76px}
-.home-hero{padding-top:166px}
-@media(max-width:700px){.nav{margin-bottom:-66px}.hero{padding-top:136px}}
 
-.home-hero{overflow:hidden}.hero-aurora{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}.home-hero>*:not(.hero-aurora){position:relative;z-index:1}
+/* Hero folds background (home only) */
+.nav{position:relative;z-index:60;background:transparent}
+.home-hero{overflow:hidden;touch-action:pan-y}
+.hero-aurora{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
+.home-hero>*:not(.hero-aurora){position:relative;z-index:1}
 .home-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg))}
-.home-hero .eyebrow{color:var(--ink);font-weight:600}
-
-.site.is-product .nav{border-bottom-color:var(--line);margin-bottom:0}
-.is-product .hero{overflow:visible}
-.is-product .home-hero::after{display:none}
-
-/* Home hero background rules must use .home-hero, never bare .hero (Product hero shares .hero). */
-
-.home-hero{touch-action:pan-y}
+.home-hero .eyebrow{color:var(--text);font-weight:600}
+.home-hero .scroll-note{bottom:12px}
