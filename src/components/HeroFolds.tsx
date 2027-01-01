@@ -60,6 +60,7 @@ void main() {
   float t = u_time * 0.4;
   vec2 p = vec2(uv.x * aspect, uv.y) / 0.9;
   float mask = trailMask(uv);
+  mask *= smoothstep(0.0, 0.35, uv.y);
   vec2 wp = p + u_vel * mask * 0.045
           + vec2(noise(p * 1.4 + t * 0.3), noise(p * 1.4 + 7.0 - t * 0.25)) * mask * 0.035;
   vec3 bgDark = vec3(0.043, 0.051, 0.063);
