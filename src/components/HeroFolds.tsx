@@ -112,11 +112,11 @@ void main() {
     let last: {x:number;y:number}|null = null, lastTime = 0;
     let vel = { x: 0, y: 0 };
     let darkMix = themeRef.current === "dark" ? 1 : 0, raf = 0;
-    const resize = () => { const r = section.getBoundingClientRect(); canvas.width = Math.max(1, Math.round(r.width)); canvas.height = Math.max(1, Math.round(r.height)); gl.viewport(0, 0, canvas.width, canvas.height); };
+    const resize = () => { const r = canvas.getBoundingClientRect(); canvas.width = Math.max(1, Math.round(r.width)); canvas.height = Math.max(1, Math.round(r.height)); gl.viewport(0, 0, canvas.width, canvas.height); };
     resize(); window.addEventListener("resize", resize);
     const stamp = (clientX: number, clientY: number) => {
       const now = performance.now();
-      const rect = section.getBoundingClientRect();
+      const rect = canvas.getBoundingClientRect();
       const px = clientX - rect.left, py = clientY - rect.top;
       if (!last) { last = { x: px, y: py }; lastTime = now; return; }
       const dx = px - last.x, dy = py - last.y;
@@ -138,8 +138,8 @@ void main() {
     const onMove = (e: PointerEvent) => stamp(e.clientX, e.clientY);
     const onDown = (e: PointerEvent) => { last = null; stamp(e.clientX, e.clientY); };
     const release = () => { last = null; };
-    section.addEventListener("pointermove", onMove);
-    section.addEventListener("pointerdown", onDown);
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerdown", onDown);
     section.addEventListener("pointerup", release);
     section.addEventListener("pointercancel", release);
     section.addEventListener("pointerleave", release);
@@ -167,7 +167,7 @@ void main() {
       raf = requestAnimationFrame(loop);
     };
     loop();
-    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", resize); section.removeEventListener("pointermove", onMove); section.removeEventListener("pointerdown", onDown); section.removeEventListener("pointerup", release); section.removeEventListener("pointercancel", release); section.removeEventListener("pointerleave", release); };
+    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", resize); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerdown", onDown); section.removeEventListener("pointerup", release); section.removeEventListener("pointercancel", release); section.removeEventListener("pointerleave", release); };
   }, []);
   return <canvas ref={ref} className="hero-aurora" aria-hidden="true" />;
 }
