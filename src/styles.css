@@ -167,3 +167,5 @@ html{scroll-behavior:smooth}
 .project-card[data-no="02"]{--accent:#8ee63f}
 .project-card[data-no="03"]{--accent:#b6f36b}
 .site.light .project-card[data-no="03"]{--accent:#4c7e19}
+.site{--accent:#b6f36b}
+.project-card[data-no="02"],.project-card[data-no="03"],.project-card[data-no="04"]{--accent:#b6f36b}
