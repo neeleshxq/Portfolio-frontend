@@ -79,7 +79,7 @@ function App() {
   const closeMenu = (): void => setMenuOpen(false);
 
   return (
-    <div className={`site ${theme}`}>
+    <div className={`site ${theme}${productRoute ? " is-product" : ""}`}>
       <header className="nav">
         <a className="brand" href="#home" onClick={handleNavClick("#home")}>NC<span>.</span></a>
         <button className="mobile-menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle menu">{menuOpen ? <X /> : <Menu />}</button>
