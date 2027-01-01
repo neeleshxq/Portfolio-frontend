@@ -85,9 +85,9 @@ void main() {
   lum = clamp(lum, 0.0, 1.15);
   vec3 darkPattern = mix(vec3(0.0902), vec3(0.93, 0.95, 0.97), pow(clamp(lum, 0.0, 1.0), 1.15)) + fringe;
   float lc = clamp(lum, 0.0, 1.0);
-  vec3 lightPattern = mix(vec3(0.612, 0.643, 0.596), vec3(1.0, 0.999, 0.985), pow(lc, 0.85));
-  lightPattern = mix(lightPattern, vec3(0.145, 0.345, 0.820), clamp(blueSide, 0.0, 1.0) * 0.72);
-  lightPattern = mix(lightPattern, vec3(0.890, 0.475, 0.110), clamp(amberSide, 0.0, 1.0) * 0.66);
+  vec3 lightPattern = mix(vec3(0.565, 0.659, 0.620), vec3(0.973, 0.980, 0.941), pow(lc, 0.85));
+  lightPattern = mix(lightPattern, vec3(0.435, 0.612, 0.675), clamp(blueSide, 0.0, 1.0) * 0.42);
+  lightPattern = mix(lightPattern, vec3(0.914, 0.706, 0.494), clamp(amberSide, 0.0, 1.0) * 0.42);
   vec3 pattern = mix(lightPattern, darkPattern, u_dark);
   vec3 bg = mix(bgLight, bgDark, u_dark);
   vec3 col = mix(bg, pattern, mask);
