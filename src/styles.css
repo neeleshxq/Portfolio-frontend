@@ -169,3 +169,6 @@ html{scroll-behavior:smooth}
 .site.light .project-card[data-no="03"]{--accent:#4c7e19}
 .site{--accent:#b6f36b}
 .project-card[data-no="02"],.project-card[data-no="03"],.project-card[data-no="04"]{--accent:#b6f36b}
+.site.light .hero{background:none;animation:none}
+
+.hero{overflow:hidden}.hero-chrome{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}.hero>*:not(.hero-chrome){position:relative;z-index:1}
