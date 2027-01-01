@@ -178,3 +178,5 @@ html{scroll-behavior:smooth}
 .nav{border-bottom-color:transparent;margin-bottom:-76px}
 .hero{padding-top:166px}
 @media(max-width:700px){.nav{margin-bottom:-66px}.hero{padding-top:136px}}
+
+.about{position:relative;overflow:hidden}.about>*:not(.hero-chrome):not(.chrome-shade){position:relative;z-index:1}

@@ -115,6 +115,7 @@ function App() {
         </section>
 
         <section className="section about" id="about">
+          <HeroChrome theme={theme} />
           <div className="section-kicker">01 / ABOUT</div>
           <div className="about-grid">
             <h2>Curious by nature.<br/><span>Builder by practice.</span></h2>
