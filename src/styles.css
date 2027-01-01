@@ -164,3 +164,6 @@ html{scroll-behavior:smooth}
 .site.light .hero h1 .sw{color:inherit}
 .project-card[data-no="02"],.project-card[data-no="04"]{--accent:#b6f36b}
 .site.light .project-card[data-no="02"],.site.light .project-card[data-no="04"]{--accent:#4c7e19}
+.project-card[data-no="02"]{--accent:#8ee63f}
+.project-card[data-no="03"]{--accent:#b6f36b}
+.site.light .project-card[data-no="03"]{--accent:#4c7e19}
