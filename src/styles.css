@@ -157,3 +157,4 @@ html{scroll-behavior:smooth}
 .site{--accent:#8ee63f}
 .hero h1 span{color:#b6f36b}
 .site.light .hero h1 span{color:var(--accent)}
+.hero h1 span{color:var(--accent)}
