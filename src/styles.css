@@ -181,3 +181,4 @@ html{scroll-behavior:smooth}
 
 .about{position:relative;overflow:hidden}.about>*:not(.hero-chrome):not(.chrome-shade){position:relative;z-index:1}
 .about::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;z-index:0;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--bg))}
+.hero-copy,.about-grid p{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);-webkit-mask-image:radial-gradient(80% 85% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(80% 85% at 50% 50%,#000 55%,transparent 100%);padding:18px 22px}
