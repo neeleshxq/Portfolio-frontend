@@ -43,12 +43,12 @@ float fbm(vec2 p) {
 float heightAt(vec2 p) {
   float t = u_time;
   vec2 q = vec2(
-    fbm(p * 1.35 + vec2(0.0, t * 0.045)),
-    fbm(p * 1.35 + vec2(5.2, 1.3 - t * 0.038))
+    fbm(p * 1.35 + vec2(0.0, t * 0.022)),
+    fbm(p * 1.35 + vec2(5.2, 1.3 - t * 0.019))
   );
   vec2 r = vec2(
-    fbm(p * 1.35 + q * 1.9 + vec2(1.7, 9.2) + t * 0.03),
-    fbm(p * 1.35 + q * 1.9 + vec2(8.3, 2.8) - t * 0.026)
+    fbm(p * 1.35 + q * 1.9 + vec2(1.7, 9.2) + t * 0.015),
+    fbm(p * 1.35 + q * 1.9 + vec2(8.3, 2.8) - t * 0.013)
   );
   float h = fbm(p * 1.35 + r * 2.2);
   float aspect = u_res.x / u_res.y;
